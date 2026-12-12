@@ -1,7 +1,9 @@
 # Flocking Simulation (Boids Algorithm)
 
 
-![Boids flocking simulation](./output.gif)
+<p align="center">
+  <img src="./output.gif" alt="Boids flocking simulation" width="800">
+</p>
 
 
 This is a C++ implementation of a 3D flocking simulation based on Craig Reynolds' Boids algorithm. The simulation shows hundreds of particles (boids) moving in a coordinated manner following simple rules that mimic the behavior of bird flocks or fish schools.
