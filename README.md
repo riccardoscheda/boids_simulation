@@ -6,7 +6,8 @@
 </p>
 
 
-This is a C++ implementation of a 3D flocking simulation based on Craig Reynolds' Boids algorithm. The simulation shows hundreds of particles (boids) moving in a coordinated manner following simple rules that mimic the behavior of bird flocks or fish schools.
+This is a C++ implementation of a 3D flocking simulation based on Craig Reynolds' Boids algorithm. The simulation shows hundreds of particles (boids) moving in a coordinated manner following simple rules that mimic the behavior of bird flocks. 
+
 
 ## Features
 
@@ -78,10 +79,11 @@ Each boid follows four simple rules:
 
 These simple rules combined produce complex, lifelike emergent behavior that resembles natural flocking phenomena.
 
-## Author
+## Authors
 
-This implementation was created as an educational demonstration of emergent behavior in computational systems.
+* **Alessandro d'Agostino** [git](https://github.com/AlessandrodAgostino/)
+* **Mattia Ceccarelli** [git](https://github.com/Mat092)
+* **Riccardo Scheda** [git](https://github.com/riccardoscheda)
 
-## License
+This project was developed in 2018 for the Complex Systems course at the Physics Department of the University of Bologna. The code is unchanged since then and contains no LLM-generated modifications.
 
-This project is released into the public domain.
