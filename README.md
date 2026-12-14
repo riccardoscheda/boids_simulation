@@ -1,4 +1,4 @@
-# Flocking Simulation (Boids Algorithm)
+# Flocking Simulation 
 
 
 <p align="center">
@@ -6,7 +6,7 @@
 </p>
 
 
-This is a C++ implementation of a 3D flocking simulation based on Craig Reynolds' Boids algorithm. The simulation shows hundreds of particles (boids) moving in a coordinated manner following simple rules that mimic the behavior of bird flocks. 
+This is a C++ implementation of a 3D flocking simulation. The simulation shows hundreds of cones (boids) moving in a coordinated manner following simple rules that mimic the behavior of bird flocks. 
 
 
 ## Features
@@ -16,12 +16,6 @@ This is a C++ implementation of a 3D flocking simulation based on Craig Reynolds
 - Real-time physics simulation with adjustable weights for different behavioral rules
 - Graphical user interface built with FLTK
 
-## Requirements
-
-- C++ compiler (g++)
-- FLTK development libraries (libfltk-dev)
-- OpenGL development libraries
-- GLUT development libraries
 
 ## Installation
 
