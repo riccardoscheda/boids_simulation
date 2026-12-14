@@ -78,10 +78,9 @@ Each boid follows four simple rules:
 
 These simple rules combined produce complex, lifelike emergent behavior that resembles natural flocking phenomena.
 
-## Author
+## Authors
 
-This implementation was created as an educational demonstration of emergent behavior in computational systems.
+* **Alessandro d'Agostino** [git](https://github.com/AlessandrodAgostino/)
+* **Mattia Ceccarelli** [git](https://github.com/Mat092)
+* **Riccardo Scheda** [git](https://github.com/riccardoscheda)
 
-## License
-
-This project is released into the public domain.
